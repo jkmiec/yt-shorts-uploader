@@ -1,0 +1,5 @@
+REM EXAMPLE ONLY - NOT ENABLED. Daily run at 10:00 AM (1 upload per channel, max 4/day).
+REM Run in an elevated cmd prompt ONLY after the owner approves turning on the schedule:
+REM schtasks /Create /TN "YT Shorts Uploader" /SC DAILY /ST 10:00 /TR "cmd /c cd /d C:\yt-shorts-uploader && set YTSU_LIVE=1 && .venv\Scripts\python.exe -m ytsu.cli run-daily --live >> %USERPROFILE%\.ytsu\run.log 2>&1"
+REM To remove: schtasks /Delete /TN "YT Shorts Uploader" /F
+REM YTSU_TOKEN_KEY must be set as a user environment variable (setx YTSU_TOKEN_KEY "...").

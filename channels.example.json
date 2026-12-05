@@ -1,0 +1,22 @@
+{
+  "channel_a": {
+    "name": "Example Channel A",
+    "voice": "channel_a.md",
+    "keywords": [
+      "example topic one",
+      "example topic two"
+    ],
+    "channel_id": "UCxxxxxxxxxxxxxxxxxxxxxA",
+    "handle": "@example_channel_a"
+  },
+  "channel_b": {
+    "name": "Example Channel B",
+    "voice": "channel_b.md",
+    "keywords": [
+      "example topic three",
+      "example topic four"
+    ],
+    "channel_id": "UCxxxxxxxxxxxxxxxxxxxxxB",
+    "handle": "@example_channel_b"
+  }
+}
